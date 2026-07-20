@@ -254,7 +254,7 @@ HideYourMind
 
 * GitHub Issues：提交功能建议或使用问题
 * GitHub Discussions
-* Email：[lee556927@gmail.com]
+* Email：[]
 
 ## 💼 商业合作
 
